@@ -15,7 +15,7 @@ PAUSE="${PAUSE:-60}"
 # nom | adresse | code HTTP attendu | texte attendu dans la réponse (vide = aucun)
 CONTROLES=(
   "Site — accueil|https://www.itektafrique-ci.com/|200|<div id=\"root\">"
-  "Site — page Services|https://www.itektafrique-ci.com/services|200|Nos services IT"
+  "Site — page Services|https://www.itektafrique-ci.com/services|200|<title>Nos services"
   "Site — envoi des formulaires (PHP)|https://www.itektafrique-ci.com/api/contact.php|405|\"ok\":false"
   "Portail — page de connexion|https://portail.itektafrique-ci.com/login|200|Portail ITEKTAFRIQUE"
   "Portail — API et base de données|https://portail.itektafrique-ci.com/backend/api/realisations_public.php|200|\"realisations\""
